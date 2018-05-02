@@ -141,16 +141,14 @@ void main(void)
 }
 
 /* Auxiliary function definitions */
-int8_t bmm150_aux_read(uint8_t id, uint8_t reg_addr, uint8_t *reg_data,
-        uint16_t len) {
+int8_t bmm150_aux_read(uint8_t id, uint8_t reg_addr, uint8_t *reg_data, uint16_t len) {
 
     (void) id; /* id is unused here */
 
     return bmi160_aux_read(reg_addr, reg_data, len, &bmi);
 }
 
-int8_t bmm150_aux_write(uint8_t id, uint8_t reg_addr, uint8_t *reg_data,
-        uint16_t len) {
+int8_t bmm150_aux_write(uint8_t id, uint8_t reg_addr, uint8_t *reg_data, uint16_t len) {
 
     (void) id; /* id is unused here */
 
