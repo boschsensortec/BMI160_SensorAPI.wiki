@@ -44,7 +44,7 @@ void main(void)
     bmi.delay_ms = user_delay_ms;
     bmi.interface = BMI160_I2C_INTF;
 
-    /* The BMM150 API is linked to the auxiliary of the BMI160 */
+    /* The BMM150 API tunnels through the auxiliary interface of the BMI160 */
     /* Check the pins of the BMM150 for the right I2C address */
     bmm.dev_id = BMM150_DEFAULT_I2C_ADDRESS;
     bmm.intf = BMM150_I2C_INTF;
